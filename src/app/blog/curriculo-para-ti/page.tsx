@@ -58,6 +58,22 @@ export default function Post() {
         <p>Uma pagina. PDF. Fonte legivel. Sem cores extravagantes. Muitos devs erram tentando fazer um curriculo "criativo" em HTML/CSS. Para vagas via plataforma, o PDF simples funciona melhor. Se a empresa pede candidatura por email, use nossos <a href="/email-profissional">Modelos de Email Profissional</a> para causar uma boa primeira impressao.</p>
 
         <p>Crie seu curriculo de TI agora com nosso <a href="/gerador-curriculo">Gerador de Curriculo</a>. E gratuito, sem cadastro e gera o PDF em segundos.</p>
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://texto-facil-9h3.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              TextoFacil <span className="text-gray-400">- Ferramentas de texto</span>
+            </a>
+            <a href="https://pdf-rapido.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              PDFRapido <span className="text-gray-400">- Converta para PDF</span>
+            </a>
+            <a href="https://imagem-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              ImagemFacil <span className="text-gray-400">- Editor de imagens</span>
+            </a>
+          </div>
+        </div>
       </article>
       <div className="mt-8 p-4 bg-primary-50 rounded-lg">
         <p className="text-sm text-gray-600"><strong>Ferramentas gratuitas:</strong> <a href="/gerador-curriculo" className="text-primary-600 hover:underline">Criar Curriculo</a> · <a href="/analisador" className="text-primary-600 hover:underline">Analisar Curriculo</a></p>
