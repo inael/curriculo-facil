@@ -4,7 +4,7 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://curriculo-facil.pages.dev'),
+  metadataBase: new URL('https://curriculo.itbooster.com.br'),
   title: {
     default: 'CurriculoFacil - Gerador de Curriculo Online Gratis',
     template: '%s | CurriculoFacil',
@@ -32,7 +32,7 @@ const orgJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'CurriculoFacil',
-  url: 'https://curriculo-facil.pages.dev',
+  url: 'https://curriculo.itbooster.com.br',
   description: 'Ferramentas gratuitas para criar curriculo profissional online.',
 }
 

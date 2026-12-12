@@ -30,7 +30,7 @@ export default function Termos() {
         <h2>8. Alteracoes nos termos</h2>
         <p>Podemos atualizar estes termos a qualquer momento. A data de atualizacao sera indicada no topo da pagina.</p>
         <h2>9. Contato</h2>
-        <p>Duvidas sobre os termos: <strong>contato@curriculofacil.com.br</strong></p>
+        <p>Duvidas sobre os termos: <strong>contato@curriculo.itbooster.com.br</strong></p>
       </div>
     </div>
   )

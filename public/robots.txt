@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_next/
 Disallow: /api/
-Sitemap: https://curriculo-facil.pages.dev/sitemap.xml
+Sitemap: https://curriculo.itbooster.com.br/sitemap.xml

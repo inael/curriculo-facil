@@ -26,7 +26,7 @@ export default function Sobre() {
         <h2>Privacidade</h2>
         <p>Nenhum dado e enviado para servidores. Todo o processamento acontece no seu navegador. Nao coletamos informacoes pessoais dos curriculos criados.</p>
         <h2>Contato</h2>
-        <p>Duvidas ou sugestoes? Entre em contato pelo email <strong>contato@curriculofacil.com.br</strong>.</p>
+        <p>Duvidas ou sugestoes? Entre em contato pelo email <strong>contato@curriculo.itbooster.com.br</strong>.</p>
       </div>
     </div>
   )

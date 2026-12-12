@@ -9,7 +9,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
       '@type': 'ListItem',
       position: i + 1,
       name: item.label,
-      ...(item.href ? { item: `https://curriculo-facil.pages.dev${item.href}` } : {}),
+      ...(item.href ? { item: `https://curriculo.itbooster.com.br${item.href}` } : {}),
     })),
   }
 

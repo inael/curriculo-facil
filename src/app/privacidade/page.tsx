@@ -26,7 +26,7 @@ export default function Privacidade() {
         <h2>6. Seus direitos (LGPD)</h2>
         <p>Em conformidade com a Lei Geral de Protecao de Dados (LGPD), voce tem direito a acessar, corrigir e excluir seus dados. Como nao armazenamos dados pessoais em servidores, basta limpar o cache do navegador.</p>
         <h2>7. Contato</h2>
-        <p>Para duvidas sobre privacidade: <strong>contato@curriculofacil.com.br</strong></p>
+        <p>Para duvidas sobre privacidade: <strong>contato@curriculo.itbooster.com.br</strong></p>
       </div>
     </div>
   )
